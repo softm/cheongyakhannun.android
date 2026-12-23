@@ -6,6 +6,14 @@
 
 ## 자세한 설명
 
+청약한눈은 정부기관이나 공공기관을 대표하지 않는 독립 서비스입니다. 청약 신청과 자격 확인은 각 기관에서 직접 진행해 주세요.
+
+공식 정보 출처
+- 한국부동산원 청약홈 분양 공고 공개 데이터 — https://www.data.go.kr/data/15098547/openapi.do
+- LH 분양·임대 공고 공개 데이터 — https://www.data.go.kr/data/15058530/openapi.do
+- SH 서울주택도시개발공사 공고 — https://www.i-sh.co.kr/app/lay2/S1T252C253/contents.do
+- LH 분양주택 공급계획 — https://apply.lh.or.kr/lhapply/apply/noti/sp/list.do?mi=201523
+
 청약한눈은 공식 청약 공고와 접수 일정을 한곳에서 확인하고 내 집 준비에 필요한 항목을 관리하는 서비스입니다.
 
 - 분양·임대 등 연결된 공식 공고 모아보기
